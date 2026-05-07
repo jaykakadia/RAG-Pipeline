@@ -1,0 +1,11 @@
+{
+	"folders": [
+		{
+			"path": "../basic_crud_Api/CRUD_todoapp"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {}
+}
